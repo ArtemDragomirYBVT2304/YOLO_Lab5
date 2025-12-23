@@ -1,0 +1,5 @@
+stop_sign
+speed_limit
+traffic_light
+pedestrian_crossing
+no_entry

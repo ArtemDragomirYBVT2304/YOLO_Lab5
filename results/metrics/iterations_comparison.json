@@ -1,0 +1,55 @@
+{
+    "target_metric": "F1",
+    "iterations_comparison": {
+        "iteration_1": {
+            "parameters": {
+                "epochs": 50,
+                "lr0": 0.01,
+                "optimizer": "SGD",
+                "imgsz": 640
+            },
+            "metrics": {
+                "mAP50": 0.967,
+                "precision": 0.991,
+                "recall": 0.968,
+                "f1_score": 0.9793649821337416
+            }
+        },
+        "iteration_2": {
+            "parameters": {
+                "data": "C:\\Users\\\u0410\u0440\u0442\u0435\u043c\\PycharmProjects\\YOLO_Lab5\\data\\processed\\dataset.yaml",
+                "epochs": 30,
+                "imgsz": 640,
+                "batch": 16,
+                "patience": 10,
+                "optimizer": "AdamW",
+                "lr0": 0.001,
+                "cos_lr": true,
+                "label_smoothing": 0.1,
+                "mixup": 0.1,
+                "name": "yolov8_n_iter2",
+                "exist_ok": true,
+                "save": true,
+                "device": "cpu",
+                "resume": false
+            },
+            "metrics": {
+                "mAP50": 0.972,
+                "precision": 0.993,
+                "recall": 0.97,
+                "f1_score": 0.981365257259297
+            }
+        }
+    },
+    "improvement": {
+        "mAP50_improvement": "0.52%",
+        "precision_improvement": "0.20%",
+        "recall_improvement": "0.21%",
+        "f1_improvement": "0.20%",
+        "absolute_f1_improvement": "0.0020"
+    },
+    "conclusions": [
+        "F1-score \u0443\u043b\u0443\u0447\u0448\u0438\u043b\u0441\u044f \u043d\u0430 0.0020 (0.20%)",
+        "\u041d\u0430\u0438\u0431\u043e\u043b\u0435\u0435 \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u044b\u0435 \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f: \u0441\u043c\u0435\u043d\u0430 \u043e\u043f\u0442\u0438\u043c\u0438\u0437\u0430\u0442\u043e\u0440\u0430, \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 cosine annealing"
+    ]
+}
